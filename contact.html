@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Travel Tips | MelakaExplorer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #faf6ed; }
+    nav { background: #2e3b2c; padding: 1rem 2rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; }
+    .logo a { color: #f9c74f; font-size: 1.7rem; text-decoration: none; font-family: 'Playfair Display', serif; }
+    .nav-links { display: flex; gap: 1.8rem; list-style: none; flex-wrap: wrap; }
+    .nav-links a { color: white; text-decoration: none; font-weight: 500; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 2rem; }
+    h2 { font-size: 2rem; border-left: 5px solid #c4452c; padding-left: 1rem; margin-bottom: 1.5rem; }
+    .contact-grid { display: flex; flex-wrap: wrap; gap: 2rem; margin: 2rem 0; }
+    .contact-form, .travel-tips { background: white; flex: 1; padding: 1.5rem; border-radius: 28px; box-shadow: 0 6px 14px rgba(0,0,0,0.05); }
+    input, textarea { width: 100%; padding: 0.8rem; margin: 0.5rem 0 1rem; border: 1px solid #ddd; border-radius: 20px; font-family: inherit; }
+    button { background: #c4452c; color: white; border: none; padding: 0.7rem 1.8rem; border-radius: 30px; cursor: pointer; font-weight: bold; }
+    footer { background: #1e2a1a; text-align: center; padding: 2rem; color: #ccc; margin-top: 2rem; }
+    .social-large a { color: #2e3b2c; margin-right: 1rem; font-size: 1.8rem; }
+    .tip-list li { margin: 0.8rem 0; list-style-type: none; }
+  </style>
+</head>
+<body>
+<nav>
+  <div class="logo"><a href="index.html">✨ MelakaExplorer.com</a></div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="attractions.html">Attractions</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="culture-food.html">Culture & Food</a></li><li><a href="itinerary.html">Trip Planner</a></li><li><a href="contact.html">Contact & Tips</a></li>
+  </ul>
+</nav>
+<div class="container">
+  <h2><i class="fas fa-envelope-open-text"></i> Travel Advisory & Contact</h2>
+  <div class="contact-grid">
+    <div class="contact-form">
+      <h3>✉️ Inquire about Melaka trip</h3>
+      <form id="inquiryForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <textarea rows="4" placeholder="Your message (e.g., tour package, itinerary advice...)"></textarea>
+        <button type="submit">Send Inquiry <i class="fas fa-paper-plane"></i></button>
+        <p id="formMsg" style="margin-top:10px; font-size:0.8rem;"></p>
+      </form>
+      <div class="social-large" style="margin-top:1rem;"><strong>Follow us:</strong> <a href="#"><i class="fab fa-instagram"></i></a> <a href="#"><i class="fab fa-facebook"></i></a> <a href="#"><i class="fab fa-twitter"></i></a></div>
+    </div>
+    <div class="travel-tips">
+      <h3><i class="fas fa-lightbulb"></i> Travel Tips & Local Info</h3>
+      <ul class="tip-list">
+        <li>☀️ <strong>Weather:</strong> Tropical all year (27°C-32°C), rainy season Sep-Nov. Carry umbrella.</li>
+        <li>🚌 <strong>Local Transport:</strong> Panorama Melaka bus (red), trishaws (RM30-50 per hour), Grab taxi available.</li>
+        <li>💡 <strong>Advisory:</strong> Respect local customs, remove shoes when entering mosques/temples.</li>
+        <li>🍜 <strong>Must-try:</strong> Nyonya chang, durian cendol, satay celup.</li>
+        <li>🏨 <strong>Accommodation:</strong> Jonker area for culture, Ayer Keroh for family resorts.</li>
+      </ul>
+      <div style="margin-top: 1rem; background:#f2e1c0; border-radius: 20px; padding: 0.8rem;"><i class="fas fa-phone-alt"></i> Tourism Melaka hotline: +606-232 8402</div>
+    </div>
+  </div>
+</div>
+<footer>
+  <p>📍 Plan ahead, travel responsibly. Melaka welcomes you!</p>
+</footer>
+<script>
+  document.getElementById('inquiryForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    document.getElementById('formMsg').innerHTML = '✅ Thank you! Our tourism team will reply within 24 hours.';
+    this.reset();
+  });
+</script>
+</body>
+</html>

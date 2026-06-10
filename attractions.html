@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attractions | MelakaExplorer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #fefcf5; }
+    nav { background: #2e3b2c; padding: 1rem 2rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; }
+    .logo a { color: #f9c74f; font-size: 1.7rem; font-weight: bold; text-decoration: none; font-family: 'Playfair Display', serif; }
+    .nav-links { display: flex; gap: 1.8rem; list-style: none; flex-wrap: wrap; }
+    .nav-links a { color: #fefcf5; text-decoration: none; font-weight: 500; }
+    .nav-links a:hover { color: #f9c74f; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+    h2 { font-size: 2.2rem; border-left: 5px solid #c4452c; padding-left: 1rem; margin-bottom: 2rem; font-family: 'Playfair Display', serif; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem; }
+    .card { background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 8px 20px rgba(0,0,0,0.08); transition: 0.3s; }
+    .card:hover { transform: translateY(-5px); }
+    .card img { width: 100%; height: 200px; object-fit: cover; }
+    .card-body { padding: 1.2rem; }
+    .card-body h3 { margin-bottom: 0.5rem; }
+    .info { font-size: 0.85rem; color: #c4452c; margin: 0.5rem 0; display: flex; gap: 1rem; flex-wrap: wrap; }
+    .map-mock { background: #e7e2d4; padding: 8px; border-radius: 16px; margin-top: 12px; font-size: 0.8rem; text-align: center; }
+    footer { background: #1e2a1a; color: #ddddcc; text-align: center; padding: 2rem; margin-top: 3rem; }
+    .btn-back { display: inline-block; margin-top: 1rem; background: #2e3b2c; color: white; padding: 0.5rem 1.5rem; border-radius: 30px; text-decoration: none; }
+    @media (max-width: 700px) { nav { flex-direction: column; gap: 0.8rem; } }
+  </style>
+</head>
+<body>
+<nav>
+  <div class="logo"><a href="index.html">✨ MelakaExplorer.com</a></div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="attractions.html">Attractions</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="culture-food.html">Culture & Food</a></li><li><a href="itinerary.html">Trip Planner</a></li><li><a href="contact.html">Contact & Tips</a></li>
+  </ul>
+</nav>
+<div class="container">
+  <h2><i class="fas fa-map-marked-alt"></i> Must-Visit Attractions in Melaka</h2>
+  <div class="cards">
+    <div class="card"><img src="https://images.unsplash.com/photo-1626790680780-e3e8aabf1d0c?q=80&w=2070&auto=format" alt="Jonker Street"><div class="card-body"><h3>Jonker Street (Jalan Hang Jebat)</h3><p>Famous night market, antique shops & weekend vibes.</p><div class="info"><span><i class="far fa-clock"></i> Fri-Sat 6pm-12am</span><span><i class="fas fa-ticket-alt"></i> Free entry</span></div><div class="map-mock"><i class="fas fa-map-pin"></i> 📍 Jonker Walk, Melaka | <i class="fab fa-google"></i> Google Maps embed available</div></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1588225306282-6d3db0b0fa01?q=80&w=2070&auto=format" alt="A Famosa"><div class="card-body"><h3>A Famosa & Stadthuys</h3><p>Remains of Portuguese fortress, Dutch square with iconic red buildings.</p><div class="info"><span>🕒 9am-6pm</span><span>🎫 RM5 (museum combo)</span></div><div class="map-mock"><i class="fas fa-map-marker-alt"></i> Bandar Hilir, Melaka</div></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1590845947670-c009801fffb2?q=80&w=2070&auto=format" alt="Melaka River Cruise"><div class="card-body"><h3>Melaka River Cruise</h3><p>Scenic 45-min cruise past murals, kampung houses & quayside cafes.</p><div class="info"><span>🕒 9am-11pm</span><span>🎫 RM25 (adult)</span></div><div class="map-mock"><i class="fas fa-water"></i> Jetty near Dutch Square</div></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1586776977607-310e9c725c2b?q=80&w=2070&auto=format" alt="Zoo Melaka"><div class="card-body"><h3>Zoo Melaka</h3><p>Night safari, over 1,200 animals. Family favourite.</p><div class="info"><span>🕒 10am-5pm (night safari 8pm)</span><span>🎫 RM35</span></div><div class="map-mock">📍 Ayer Keroh, Melaka</div></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1593697821251-2e1a50f7d9aa?q=80&w=2070&auto=format" alt="Melaka Waterpark"><div class="card-body"><h3>Melaka Waterpark</h3><p>Slides, wave pool & family fun at Ayer Keroh.</p><div class="info"><span>🕒 10am-6pm</span><span>🎫 RM30-40</span></div><div class="map-mock">📍 Freeport A'Famosa Outlet</div></div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1512899447871-6b7b6fd3bb64?q=80&w=2070&auto=format" alt="Snow World Melaka"><div class="card-body"><h3>Snow World Melaka</h3><p>Indoor winter experience, snow play & sledding.</p><div class="info"><span>🕒 11am-8pm</span><span>🎫 RM28</span></div><div class="map-mock">📍 Ayer Keroh, Melaka</div></div></div>
+  </div>
+  <div style="text-align: center; margin-top: 2rem;"><a href="index.html" class="btn-back"><i class="fas fa-home"></i> Back to Home</a></div>
+</div>
+<footer><p>© MelakaExplorer — Plan your heritage trail</p></footer>
+</body>
+</html>

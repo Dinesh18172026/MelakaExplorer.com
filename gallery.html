@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | MelakaExplorer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #fef8ec; }
+    nav { background: #2e3b2c; padding: 1rem 2rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; }
+    .logo a { color: #f9c74f; font-size: 1.7rem; font-weight: bold; text-decoration: none; font-family: 'Playfair Display', serif; }
+    .nav-links { display: flex; gap: 1.8rem; list-style: none; flex-wrap: wrap; }
+    .nav-links a { color: #fefcf5; text-decoration: none; font-weight: 500; }
+    .nav-links a:hover { color: #f9c74f; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+    h2 { font-family: 'Playfair Display', serif; font-size: 2.2rem; border-left: 5px solid #c4452c; padding-left: 1rem; margin-bottom: 1.5rem; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.2rem; margin: 2rem 0; }
+    .gallery-grid a img { width: 100%; height: 200px; object-fit: cover; border-radius: 20px; transition: 0.2s; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    .video-section { background: #2c2b28; border-radius: 28px; padding: 1.5rem; margin: 2rem 0; color: white; }
+    .video-section iframe { width: 100%; border-radius: 20px; aspect-ratio: 16 / 9; }
+    .categories { display: flex; gap: 0.8rem; flex-wrap: wrap; margin: 1rem 0; justify-content: center; }
+    .cat-badge { background: #e7dbbc; padding: 0.4rem 1rem; border-radius: 30px; font-weight: 600; color: #2e3b2c; }
+    footer { background: #1e2a1a; text-align: center; padding: 2rem; color: #ccc; margin-top: 2rem; }
+  </style>
+</head>
+<body>
+<nav>
+  <div class="logo"><a href="index.html">✨ MelakaExplorer.com</a></div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="attractions.html">Attractions</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="culture-food.html">Culture & Food</a></li><li><a href="itinerary.html">Trip Planner</a></li><li><a href="contact.html">Contact & Tips</a></li>
+  </ul>
+</nav>
+<div class="container">
+  <h2><i class="fas fa-images"></i> Multimedia Gallery — Melaka Moments</h2>
+  <div class="categories"><span class="cat-badge">🏛️ Heritage</span><span class="cat-badge">🍜 Food Trail</span><span class="cat-badge">🌿 Nature</span><span class="cat-badge">🎆 Night Activities</span></div>
+  <div class="gallery-grid">
+    <a href="https://images.unsplash.com/photo-1560200353-ce0a76b1d438?q=80&w=2070&auto=format" data-lightbox="melaka-gallery" data-title="Stadthuys Red Square"><img src="https://images.unsplash.com/photo-1560200353-ce0a76b1d438?q=80&w=600&auto=format" alt="Stadthuys"></a>
+    <a href="https://images.unsplash.com/photo-1626790680780-e3e8aabf1d0c?q=80&w=2070&auto=format" data-lightbox="melaka-gallery" data-title="Jonker Street Night Market"><img src="https://images.unsplash.com/photo-1626790680780-e3e8aabf1d0c?q=80&w=600&auto=format" alt="Jonker"></a>
+    <a href="https://images.unsplash.com/photo-1590845947670-c009801fffb2?q=80&w=2070&auto=format" data-lightbox="melaka-gallery" data-title="Melaka River Cruise"><img src="https://images.unsplash.com/photo-1590845947670-c009801fffb2?q=80&w=600&auto=format" alt="River"></a>
+    <a href="https://images.unsplash.com/photo-1588225306282-6d3db0b0fa01?q=80&w=2070&auto=format" data-lightbox="melaka-gallery" data-title="A Famosa Fort"><img src="https://images.unsplash.com/photo-1588225306282-6d3db0b0fa01?q=80&w=600&auto=format" alt="AFamosa"></a>
+    <a href="https://images.unsplash.com/photo-1586776977607-310e9c725c2b?q=80&w=2070&auto=format" data-lightbox="melaka-gallery" data-title="Zoo Melaka Night Safari"><img src="https://images.unsplash.com/photo-1586776977607-310e9c725c2b?q=80&w=600&auto=format" alt="Zoo"></a>
+    <a href="https://images.unsplash.com/photo-1512899447871-6b7b6fd3bb64?q=80&w=2070&auto=format" data-lightbox="melaka-gallery" data-title="Nyonya Kuih"><img src="https://images.unsplash.com/photo-1512899447871-6b7b6fd3bb64?q=80&w=600&auto=format" alt="Nyonya food"></a>
+  </div>
+  <div class="video-section">
+    <h3 style="color:#f9c74f;"><i class="fas fa-play-circle"></i> Experience Melaka - Drone & Tour Video</h3>
+    <iframe src="https://www.youtube.com/embed/9q7T35F0U-I?si=Jc0cIZOeYjC0Svl_" title="Melaka Tourism Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <p style="margin-top: 1rem;">🎥 Aerial views of Melaka Strait, Jonker night vibe, and cultural parade.</p>
+  </div>
+  <div style="text-align:center;"><a href="index.html" style="background:#2e3b2c; color:white; padding:0.6rem 1.8rem; border-radius:40px; text-decoration:none;">Back to Home</a></div>
+</div>
+<footer><p>📸 Capturing Melaka's heart — heritage, food & nightlife.</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox-plus-jquery.min.js"></script>
+</body>
+</html>

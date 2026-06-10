@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trip Planner | MelakaExplorer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin:0; padding:0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #fef7e9; }
+    nav { background: #2e3b2c; padding: 1rem 2rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; }
+    .logo a { color: #f9c74f; font-size: 1.7rem; text-decoration: none; font-family: 'Playfair Display', serif; }
+    .nav-links { display: flex; gap: 1.8rem; list-style: none; flex-wrap: wrap; }
+    .nav-links a { color: white; text-decoration: none; font-weight: 500; }
+    .container { max-width: 1000px; margin: auto; padding: 2rem; }
+    h2 { font-size: 2rem; border-left: 5px solid #c4452c; padding-left: 1rem; margin-bottom: 1.5rem; }
+    .itinerary-buttons { display: flex; gap: 1rem; margin: 1rem 0; flex-wrap: wrap; }
+    .itinerary-btn { background: #e7dbbc; border: none; padding: 0.6rem 1.5rem; border-radius: 40px; font-weight: 600; cursor: pointer; transition: 0.2s; }
+    .itinerary-btn.active { background: #c4452c; color: white; }
+    .day-plan { display: none; background: white; border-radius: 32px; padding: 1.8rem; box-shadow: 0 8px 16px rgba(0,0,0,0.05); margin: 1rem 0; }
+    .day-plan.active-day { display: block; }
+    .tip-box { background: #f2e6da; border-radius: 28px; padding: 1.5rem; margin-top: 2rem; }
+    footer { background: #1e2a1a; padding: 2rem; text-align: center; color: #ccc; margin-top: 2rem; }
+    ul { margin-left: 1.5rem; }
+    li { margin: 0.5rem 0; }
+  </style>
+</head>
+<body>
+<nav>
+  <div class="logo"><a href="index.html">✨ MelakaExplorer.com</a></div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li><li><a href="attractions.html">Attractions</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="culture-food.html">Culture & Food</a></li><li><a href="itinerary.html">Trip Planner</a></li><li><a href="contact.html">Contact & Tips</a></li>
+  </ul>
+</nav>
+<div class="container">
+  <h2><i class="fas fa-calendar-alt"></i> Melaka Trip Planner</h2>
+  <p>Choose your pace — historical walks, food hunting, and river magic.</p>
+  <div class="itinerary-buttons">
+    <button class="itinerary-btn active" data-day="day1">1-Day Express</button>
+    <button class="itinerary-btn" data-day="day2">2-Day Heritage & Food</button>
+    <button class="itinerary-btn" data-day="day3">3-Day Complete Melaka</button>
+  </div>
+  <div id="day1" class="day-plan active-day"><h3>✨ 1-Day Historical Highlights</h3><ul><li>Morning: A Famosa & St. Paul’s Hill (9am-11am)</li><li>Late morning: Stadthuys & Christ Church + Dutch Square photostop</li><li>Lunch: Chicken rice ball at Jonker Street</li><li>Afternoon: Melaka River Cruise (30min)</li><li>Evening: Jonker Walk Night Market (weekend only) or Jalan Kee Ann food street.</li><li><strong>Travel tip:</strong> Walkable core zone, wear comfortable shoes.</li></ul></div>
+  <div id="day2" class="day-plan"><h3>📅 2-Day: Culture + Nyonya Feast</h3><ul><li><strong>Day 1:</strong> Heritage walk (A Famosa, St. Paul’s, Stadthuys), Baba Nyonya Heritage Museum, dinner at Nancy's Kitchen (Nyonya food).</li><li><strong>Day 2:</strong> Morning: Melaka Sultanate Palace & Melaka Riverwalk. Lunch: Asam Pedas along Banda Hilir. Afternoon: The Shore Oceanarium or shopping at Jonker. Evening: river cruise night lights.</li><li><strong>Bonus:</strong> Try cendol at Jonker 88.</li></ul></div>
+  <div id="day3" class="day-plan"><h3>🗺️ 3-Day Complete Melaka Experience</h3><ul><li><strong>Day 1:</strong> Heritage zone + Menara Taming Sari revolving tower + river cruise.</li><li><strong>Day 2:</strong> Ayer Keroh attractions: Zoo Melaka, Melaka Waterpark, Snow World.</li><li><strong>Day 3:</strong> Portuguese Settlement for seafood lunch, visit Melaka Bird Park & return to Jonker for souvenir hunting.</li><li><strong>Travel tip:</strong> Rent a bicycle or use Grab for Ayer Keroh zone.</li></ul></div>
+  <div class="tip-box"><i class="fas fa-lightbulb"></i> <strong>Must-Do Activities:</strong> Trishaw ride with flowers & music, try Nyonya laksa, capture sunset at Melaka River. Estimated travel route: start from Dutch Square → Jonker → River Cruise → Ayer Keroh (by car).</div>
+</div>
+<footer><p>✈️ Plan smart — Book stays near Jonker for easy access.</p></footer>
+<script>
+  const btns = document.querySelectorAll('.itinerary-btn');
+  const plans = document.querySelectorAll('.day-plan');
+  btns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const dayId = btn.getAttribute('data-day');
+      btns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      plans.forEach(plan => plan.classList.remove('active-day'));
+      document.getElementById(dayId).classList.add('active-day');
+    });
+  });
+</script>
+</body>
+</html>
